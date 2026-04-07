@@ -77,9 +77,3 @@
 </div>
 
 ###
-
-## 📈 GitHub stats
-> (These cards are optional. If you don’t like automated stats, remove this section.)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ideepakchauhan7&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ideepakchauhan7&layout=compact&theme=transparent)
